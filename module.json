@@ -1,0 +1,46 @@
+{
+  "id": "sr5-rigger-assistant",
+  "title": "SR5 Rigger Assistant",
+  "description": "SR5 Rigger Assistant: patches native SR5 drone/vehicle actions, mounted weapon gunnery, autopilot follow-up Physical Defense, Smartsoft, vehicle damage resistance, and jumped-in biofeedback prompts.",
+  "version": "1.0.0",
+  "socket": true,
+  "authors": [
+    {
+      "name": "Yannick Chartrand",
+      "url": "https://github.com/chartray-CA"
+    }
+  ],
+  "url": "https://github.com/chartray-CA/sr5-rigger-assistant",
+  "manifest": "https://github.com/chartray-CA/sr5-rigger-assistant/releases/latest/download/module.json",
+  "download": "https://github.com/chartray-CA/sr5-rigger-assistant/releases/download/v1.0.0/sr5-rigger-assistant.zip",
+  "license": "LICENSE",
+  "readme": "README.md",
+  "bugs": "https://github.com/chartray-CA/sr5-rigger-assistant/issues",
+  "changelog": "https://github.com/chartray-CA/sr5-rigger-assistant/releases",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.364",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "shadowrun5e",
+        "type": "system",
+        "manifest": "https://foundryvtt.com/packages/shadowrun5e",
+        "compatibility": {
+          "minimum": "0.36.1",
+          "verified": "0.36.1"
+        }
+      }
+    ]
+  },
+  "scripts": [
+    "scripts/sr5-rigger-assistant.js"
+  ],
+  "esmodules": [],
+  "styles": [
+    "styles.css"
+  ],
+  "packs": []
+}

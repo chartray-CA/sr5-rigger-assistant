@@ -1,0 +1,14 @@
+# Local development metadata
+.agents/
+.codex/
+
+# Historical local release and diagnostic archives
+Archives/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated release artifacts
+sr5-rigger-assistant.zip

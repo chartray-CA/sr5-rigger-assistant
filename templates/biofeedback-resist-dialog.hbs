@@ -1,0 +1,110 @@
+<form class="sr5-ra-biofeedback-test-form">
+  <div class="dialog-content-common">
+    <div class="document">
+      <img src="{{controllerImg}}" />
+      <a class="entity-link content-link" data-type="Actor" data-uuid="{{controllerUuid}}">{{controllerName}}</a>
+    </div>
+    <hr/>
+    <div>
+      <div class="form-group">
+        <label>{{localize "SR5.IncomingDamage"}}</label>
+        <input type="number" name="test.data.incomingDamage.value" value="{{dv}}" min="0" data-dtype="Number"/>
+      </div>
+      <div class="form-group">
+        <label>{{localize "SR5.DamageType"}}</label>
+        <select name="test.data.incomingDamage.type.value">
+          {{#each damageTypeOptions}}
+            <option value="{{value}}" {{#if (eq value ../damageType)}}selected{{/if}}>{{localize label}}</option>
+          {{/each}}
+        </select>
+      </div>
+      <div class="form-group">
+        <label>{{localize "SR5.AP"}}</label>
+        <input type="number" name="test.data.incomingDamage.ap.value" value="0" data-dtype="Number"/>
+      </div>
+      <div class="form-group">
+        <label>{{localize "SR5.Element.Label"}}</label>
+        <select name="test.data.incomingDamage.element.value">
+          {{#each elementOptions}}
+            <option value="{{value}}">{{localize label}}</option>
+          {{/each}}
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <div class="dialog-content-common">
+      <hr/>
+      <div class="common-test">
+        <span class="test-code">
+          <span class="test-code-term">Willpower {{willpower}}</span> +
+          <span class="test-code-term">Firewall {{firewall}}</span>
+        </span>
+      </div>
+      <hr/>
+      <div>
+        <div class="form-group modifiable-value" data-path="test.data.pool">
+          <label data-tooltip="SR5.Tooltips.Test.Pool">{{localize "SR5.DicePool"}}</label>
+          <div class="form-fields">
+            <input type="number" name="test.data.pool" value="{{pool}}" size="3" maxlength="3" data-dtype="Number"/>
+            <a class="toggle-breakdown disabled" title="Toggle Breakdown"><i class="fas fa-chevron-up"></i></a>
+          </div>
+          <ol class="breakdown-list"></ol>
+        </div>
+        <div class="form-group modifiable-value" data-path="test.data.limit">
+          <label data-tooltip="SR5.Tooltips.Test.Limit">{{localize "SR5.Limit"}}</label>
+          <div class="form-fields">
+            <input type="number" name="test.data.limit" value="0" size="3" maxlength="3" data-dtype="Number"/>
+            <a class="toggle-breakdown disabled" title="Toggle Breakdown"><i class="fas fa-chevron-up"></i></a>
+          </div>
+          <ol class="breakdown-list"></ol>
+        </div>
+        <div class="form-group modifiable-value" data-path="test.data.threshold">
+          <label data-tooltip="SR5.Tooltips.Test.Threshold">{{localize "SR5.Threshold"}}</label>
+          <div class="form-fields">
+            <input type="number" name="test.data.threshold" value="0" size="3" maxlength="3" data-dtype="Number"/>
+            <a class="toggle-breakdown disabled" title="Toggle Breakdown"><i class="fas fa-chevron-up"></i></a>
+          </div>
+          <ol class="breakdown-list"></ol>
+        </div>
+      </div>
+
+      <hr/>
+      <div class="modify-roll-section expanded" data-section="modify-roll">
+        <div class="modify-roll-header">
+          <label class="modify-roll-title">{{localize "SR5.ModifyRoll"}}</label>
+          <a data-action="toggleModifyRoll" class="toggle-modify-roll" title="{{localize 'SR5.ToggleSection'}}">
+            <i class="fas fa-chevron-up"></i>
+          </a>
+        </div>
+        <div class="modify-roll-content">
+          <div class="form-group toggle-checkbox-row">
+            <label data-tooltip="SR5.Tooltips.Test.BuyHits">{{localize "SR5.BuyHits"}}</label>
+            <input type="checkbox" name="test.data.buyHits" />
+          </div>
+          <div class="form-group toggle-checkbox-row">
+            <label data-tooltip="SR5.Tooltips.Test.PushTheLimit">{{localize "SR5.PushTheLimit"}} ({{edgeUses}}/{{edgeValue}})</label>
+            <input type="checkbox" name="test.data.pushTheLimit" />
+          </div>
+          <div class="form-group">
+            <label data-tooltip="SR5.Tooltips.Test.RollMode">{{localize "SR5.RollMode"}}</label>
+            <div class="split-button roll-mode-controls" role="group" aria-label="{{localize 'SR5.RollMode'}}">
+              {{#each rollModes as |cfg mode|}}
+                <button
+                  type="button"
+                  class="ui-control icon roll-mode-button {{cfg.icon}}"
+                  data-action="rollMode"
+                  data-roll-mode="{{mode}}"
+                  aria-label="{{cfg.label}}"
+                  data-tooltip="{{cfg.label}}"
+                  aria-pressed="{{#if (eq mode ../currentRollMode)}}true{{else}}false{{/if}}"
+                ></button>
+              {{/each}}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</form>

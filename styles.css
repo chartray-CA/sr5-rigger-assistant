@@ -1,0 +1,40 @@
+.sr5-ra-biofeedback-test-dialog .sr5-ra-biofeedback-test-form { min-width: 300px; }
+.sr5-ra-biofeedback-test-dialog .document a,
+.sr5-ra-biofeedback-test-dialog .document .content-link,
+.sr5-ra-biofeedback-test-dialog .document .entity-link { color: var(--sr5v2-text-primary) !important; font-weight: 800 !important; text-shadow: none; }
+
+.sr5-ra-bio-card .sr5-ra-document-label { color: var(--sr5-card-text); font-weight: 700; }
+.sr5-ra-bio-card .sr5-ra-apply-biofeedback-damage { cursor: pointer; }
+.sr5-ra-bio-card .sr5-ra-roll-details .sr5-ra-roll-formula { overflow-wrap: anywhere; }
+.sr5-ra-initiative-row {
+  display: block !important;
+}
+
+.sr5-ra-initiative-row > .value {
+  display: none !important;
+}
+
+.sr5-ra-initiative-status {
+  box-sizing: border-box;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  width: 100% !important;
+  min-width: 0;
+  padding: 0.35rem 0.5rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+
+.sr5-ra-initiative-line {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.sr5-ra-initiative-line-1,
+.sr5-ra-initiative-line-3 {
+  font-weight: 700;
+}
