@@ -38,3 +38,128 @@
 .sr5-ra-initiative-line-3 {
   font-weight: 700;
 }
+
+#programs-scroll:has(.sr5-ra-software-summary) {
+  container-type: inline-size;
+}
+
+.sr5-ra-software-summary {
+  align-items: center;
+  background: rgba(245, 183, 34, 0.08);
+  border-bottom: 1px solid rgba(245, 183, 34, 0.45);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+  gap: 0.15rem 0.75rem;
+  justify-content: space-between;
+  padding: 0.22rem 0.4rem;
+}
+
+.sr5-ra-software-summary--warning {
+  background: rgba(170, 35, 35, 0.22);
+  color: #ffcb6b;
+}
+
+.sr5-ra-software-group {
+  margin: 0;
+}
+
+.sr5-ra-software-group > header {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.045);
+  border-bottom: 1px solid rgba(245, 183, 34, 0.22);
+  display: flex;
+  font-size: 0.68rem;
+  justify-content: space-between;
+  letter-spacing: 0.04em;
+  padding: 0.12rem 0.4rem;
+  text-transform: uppercase;
+}
+
+.sr5-ra-software-group-body:empty::after {
+  color: var(--sr5v2-text-secondary, #aeb4bb);
+  content: "None";
+  display: block;
+  font-size: 0.68rem;
+  font-style: italic;
+  padding: 0.2rem 0.4rem;
+}
+
+.sr5-ra-software-row > .list-item {
+  align-items: center;
+  min-width: 0;
+}
+
+.sr5-ra-software-row .list-item-start {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  flex-flow: row nowrap;
+  min-width: 0;
+}
+
+.sr5-ra-software-row .list-item-icons {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+.sr5-ra-software-meta {
+  color: var(--sr5v2-text-secondary, #aeb4bb);
+  font-size: 0.62rem;
+  line-height: 1.1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sr5-ra-software-row--invalid {
+  opacity: 0.65;
+}
+
+.sr5-ra-software-row--invalid .sr5-ra-software-meta {
+  color: #ffcb6b;
+}
+
+.sr5-ra-software-image {
+  flex: 0 0 auto;
+  height: 1.3rem;
+  margin-right: 0.3rem;
+  width: 1.3rem;
+}
+
+.sr5-ra-software-image img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.sr5-ra-software-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sr5-ra-autosoft-reference .list-item-desc .description-body:empty::after {
+  color: var(--sr5v2-text-secondary, #aeb4bb);
+  content: "No description.";
+  font-style: italic;
+}
+
+.sr5-ra-autosoft-reference [aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+@container (max-width: 28rem) {
+  .sr5-ra-software-summary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sr5-ra-software-meta {
+    font-size: 0.58rem;
+  }
+}

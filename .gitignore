@@ -11,4 +11,6 @@ Thumbs.db
 *.log
 
 # Generated release artifacts
+tmp/
 sr5-rigger-assistant.zip
+sr5-rigger-assistant-test.zip

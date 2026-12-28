@@ -1,0 +1,9 @@
+# Preserve the tested distribution bytes across Windows and Unix checkouts.
+* text=auto eol=lf
+.gitignore text eol=crlf
+AGENTS.md text eol=crlf
+LICENSE text eol=crlf
+scripts/sr5-rigger-assistant.js text eol=crlf
+templates/biofeedback-resist-dialog.hbs text eol=crlf
+# The validated stylesheet currently mixes LF and CRLF.
+styles.css -text !eol whitespace=cr-at-eol
